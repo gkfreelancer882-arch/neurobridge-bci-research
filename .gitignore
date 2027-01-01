@@ -1,0 +1,18 @@
+# Python virtual environment
+neurobridge-env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Raw EEG datasets
+data/
+*.edf
+
+# Temporary files
+*.tmp
+*.log
+
+# IDE settings
+.vscode/
+.idea/
